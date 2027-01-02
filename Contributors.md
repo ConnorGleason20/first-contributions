@@ -186,7 +186,8 @@
 - [vanshika sharma](https://github.com/vanshikahh24)
 - [Ansh Pandey] (https://github.com/ansh-pandey5/) - Hi, I am Ansh
 -[Osmar Gonzalez](https://github.com/manteco16)
-- [Visshaal Ramachandran](https://github.com/visshaalpvt)
+- - [ASHHAD ZAIDI](https://github.com)
+
 - [Akshaya] (https://github.com/Akshaya313)
 - [Ryan Beck] (https://github.com/beckrma)
 - [Tyler Stull]
