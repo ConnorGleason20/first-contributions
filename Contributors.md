@@ -10910,8 +10910,10 @@ C
 - [Pradeep](https://github.com/Pradeeeeeeeep)
 - [cincikmaty-byte](https://github.com/cincikmaty-byte)
 - [Khushi](https://github.com/yadavkhushi-sketch)
+- [Priyansh Indane](https://github.com/priyansh-indane)
 - [Sattwik Hiwale] (https://github.com/SattwikHiwale)
 - [Ankita Priyadarsini Mallik] (https://github.com/ankita25-06) "This is my first contribution of the year" 
 - [Saif Dalwale] (https://github.com/SaifDalwale08)
 - CodeAvex (https://github.com/CodeAvex)
 - [Rushikesh Shirwalkar](https://github.com/Rushikesh54)
+
