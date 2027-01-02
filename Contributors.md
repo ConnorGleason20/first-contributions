@@ -10906,3 +10906,4 @@ C
 - [Ankita Priyadarsini Mallik] (https://github.com/ankita25-06) "This is my first contribution of the year" 
 - [Saif Dalwale] (https://github.com/SaifDalwale08)
 - CodeAvex (https://github.com/CodeAvex)
+- [Rushikesh Shirwalkar](https://github.com/Rushikesh54)
