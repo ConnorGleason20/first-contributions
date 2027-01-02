@@ -1,6 +1,7 @@
 - [Diwakr Singh](https://github.com/thewalkersingh)
 - [Adarsh Singh](https://github.com/adarshsingh2312)
 - [Chundru Mohith Shashank](https://github.com/MohithShashankChundru-08)
+- [Bhanu SBG]https://github.com/Durga-Bhavani-0790/first-contributions.git
 - [Rajvardhan Patil] (https://github.com/patilrajvardhan473-collab/first-contributions.git)
 - [oury bary](https://github.com/oury-git)
 - [Wang](https://github.com/Duskva)
