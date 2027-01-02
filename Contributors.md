@@ -10884,6 +10884,7 @@ C
 - [Nandini Kale](https://github.com/nandini-cyber)
 - [Pchesik](https://github.com/Pchesik)
 - [Aditya Patil](https://github.com/AdityaPatil2727)
+- [Diya Shah](https://github.com/diya68230-png)
 - [Anumeh Patil](https://github.com/QuantumRusk)
 - [Akshay Bhuvanagiri](https://github.com/akshayb9871-svg/first-contributions.git)
 - [Harsh Jha](https://github.com/HarshJha790)
