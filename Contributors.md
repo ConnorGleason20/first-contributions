@@ -36,6 +36,7 @@
 - [Sonal Bansal](https://github.com/sonalb050/first-contributions.git)
 - [reheiscool1239-maker](https://github.com)
 - [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
+- [Jorge Morales](https://github.com/Jorge-11not)
 - [violet0486](https://github.com/violet0486)
 - [Danish P](https://github.com/Danish1923)
 - [Mandadi Satwika](https://github.com/Satwika-Mandadi)
