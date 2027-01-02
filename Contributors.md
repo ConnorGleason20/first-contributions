@@ -7,6 +7,7 @@
 - [Wang](https://github.com/Duskva)
 - [David Soto Lee](https://github.com/ten10-hybrid)
 - [Andrea De Vita](https://github.com/nakfiejai-create)
+- [Ritesh Marane](https://github.com/riteshmarane1328-byte)
 - [Kirtan Kyada](https://github.com/Kirtan026)
 - [Divye Garg](https://github.com/atheismisthesaviour)
 - [yeeciao](https://github.com/yeeciao)
