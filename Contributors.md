@@ -200,6 +200,7 @@
 - [Gyan Pathak](https://github.com/GyanPathak)
 - [Chinmaya Gambhir]-"Be Grateful"
 - [Tanmay Godha](https://github.com/tanmaygodha25)
+- [Anushka Kusmude](https://github.com/anushkak270706-bot)
 - [Rudra Sharma](https://github.com/AdoxicG)
 - [Anshuman Moharana](https://github.com/shumanarya0)
 - [Dhananjay pandya](https://github.com/dhuruvpandya-max)
